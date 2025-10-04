@@ -5,7 +5,7 @@ import { AuthContext } from "../context/AuthContext.jsx";
 import Layout from "./layout/Layout.jsx";
 import { useNavigate } from "react-router-dom";
 
-const BASE_URL = import.meta.env.VITE_BASE_URL || "http://localhost:5000";
+const BASE_URL = import.meta.env.VITE_BASE_URL;
 
 const Profile = () => {
     const { token, setToken, setUser } = useContext(AuthContext);

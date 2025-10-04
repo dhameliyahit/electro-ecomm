@@ -4,7 +4,7 @@ import axios from "axios";
 import AdminLayout from "./AdminLayout";
 import { AuthContext } from "../../context/AuthContext";
 
-const BASE_URL = import.meta.env.VITE_BASE_URL || "http://localhost:5000";
+const BASE_URL = import.meta.env.VITE_BASE_URL;
 
 const Users = () => {
     const { token } = useContext(AuthContext);

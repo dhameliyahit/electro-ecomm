@@ -5,7 +5,7 @@ import { useNavigate } from "react-router-dom";
 import axios from "axios";
 import Layout from "./layout/Layout";
 
-const BASE_URL = import.meta.env.VITE_BASE_URL || "http://localhost:5000";
+const BASE_URL = import.meta.env.VITE_BASE_URL;
 
 const Cart = () => {
     const { cart, totalPrice, clearCart, incrementQty, decrementQty, removeFromCart } =
